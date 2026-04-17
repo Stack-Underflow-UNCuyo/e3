@@ -1,4 +1,4 @@
-package com.cavanosa.crudretrofitapp.fragments;
+package com.stackunderflow.crudretrofitapp.fragments;
 
 import android.app.AlertDialog;
 import android.app.Dialog;
@@ -8,7 +8,7 @@ import android.util.Log;
 
 import androidx.fragment.app.DialogFragment;
 
-import com.cavanosa.crudretrofitapp.interfaces.DeleteInteface;
+import com.stackunderflow.crudretrofitapp.interfaces.DeleteInteface;
 
 public class DeleteFragment extends DialogFragment {
 

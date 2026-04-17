@@ -1,7 +1,7 @@
-package com.cavanosa.crudretrofitapp.interfaces;
+package com.stackunderflow.crudretrofitapp.interfaces;
 
-import com.cavanosa.crudretrofitapp.dto.ProductDto;
-import com.cavanosa.crudretrofitapp.model.Product;
+import com.stackunderflow.crudretrofitapp.dto.ProductDto;
+import com.stackunderflow.crudretrofitapp.model.Product;
 
 import java.util.List;
 

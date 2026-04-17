@@ -1,4 +1,4 @@
-package com.cavanosa.crudretrofitapp.activities;
+package com.stackunderflow.crudretrofitapp.activities;
 
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -12,12 +12,12 @@ import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Toast;
 
-import com.cavanosa.crudretrofitapp.MainActivity;
-import com.cavanosa.crudretrofitapp.R;
-import com.cavanosa.crudretrofitapp.dto.ProductDto;
-import com.cavanosa.crudretrofitapp.interfaces.CRUDInterface;
-import com.cavanosa.crudretrofitapp.model.Product;
-import com.cavanosa.crudretrofitapp.utils.Constants;
+import com.stackunderflow.crudretrofitapp.MainActivity;
+import com.stackunderflow.crudretrofitapp.R;
+import com.stackunderflow.crudretrofitapp.dto.ProductDto;
+import com.stackunderflow.crudretrofitapp.interfaces.CRUDInterface;
+import com.stackunderflow.crudretrofitapp.model.Product;
+import com.stackunderflow.crudretrofitapp.utils.Constants;
 
 import retrofit2.Call;
 import retrofit2.Callback;

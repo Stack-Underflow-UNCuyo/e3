@@ -1,4 +1,4 @@
-package com.cavanosa.crudretrofitapp;
+package com.stackunderflow.crudretrofitapp;
 
 import androidx.annotation.RequiresApi;
 import androidx.appcompat.app.AppCompatActivity;
@@ -11,11 +11,11 @@ import android.view.View;
 import android.widget.ListView;
 import android.widget.Toast;
 
-import com.cavanosa.crudretrofitapp.activities.CreateActivity;
-import com.cavanosa.crudretrofitapp.adapters.ProductsAdapter;
-import com.cavanosa.crudretrofitapp.interfaces.CRUDInterface;
-import com.cavanosa.crudretrofitapp.model.Product;
-import com.cavanosa.crudretrofitapp.utils.Constants;
+import com.stackunderflow.crudretrofitapp.activities.CreateActivity;
+import com.stackunderflow.crudretrofitapp.adapters.ProductsAdapter;
+import com.stackunderflow.crudretrofitapp.interfaces.CRUDInterface;
+import com.stackunderflow.crudretrofitapp.model.Product;
+import com.stackunderflow.crudretrofitapp.utils.Constants;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 
 import java.util.List;

@@ -1,4 +1,4 @@
-package com.cavanosa.crudretrofitapp.adapters;
+package com.stackunderflow.crudretrofitapp.adapters;
 
 import android.content.Context;
 import android.content.Intent;
@@ -9,9 +9,9 @@ import android.widget.BaseAdapter;
 import android.widget.Button;
 import android.widget.TextView;
 
-import com.cavanosa.crudretrofitapp.R;
-import com.cavanosa.crudretrofitapp.activities.DetailActivity;
-import com.cavanosa.crudretrofitapp.model.Product;
+import com.stackunderflow.crudretrofitapp.R;
+import com.stackunderflow.crudretrofitapp.activities.DetailActivity;
+import com.stackunderflow.crudretrofitapp.model.Product;
 
 import java.util.List;
 

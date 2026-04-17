@@ -1,6 +1,4 @@
-package com.cavanosa.crudretrofitapp.model;
-
-import androidx.annotation.NonNull;
+package com.stackunderflow.crudretrofitapp.model;
 
 import java.io.Serializable;
 

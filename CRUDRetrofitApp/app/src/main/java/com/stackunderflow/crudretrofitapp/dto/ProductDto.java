@@ -1,4 +1,4 @@
-package com.cavanosa.crudretrofitapp.dto;
+package com.stackunderflow.crudretrofitapp.dto;
 
 public class ProductDto {
     private String name;

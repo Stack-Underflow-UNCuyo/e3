@@ -1,4 +1,4 @@
-package com.cavanosa.crudretrofitapp.activities;
+package com.stackunderflow.crudretrofitapp.activities;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.FragmentManager;
@@ -11,13 +11,13 @@ import android.widget.Button;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import com.cavanosa.crudretrofitapp.MainActivity;
-import com.cavanosa.crudretrofitapp.R;
-import com.cavanosa.crudretrofitapp.fragments.DeleteFragment;
-import com.cavanosa.crudretrofitapp.interfaces.CRUDInterface;
-import com.cavanosa.crudretrofitapp.interfaces.DeleteInteface;
-import com.cavanosa.crudretrofitapp.model.Product;
-import com.cavanosa.crudretrofitapp.utils.Constants;
+import com.stackunderflow.crudretrofitapp.MainActivity;
+import com.stackunderflow.crudretrofitapp.R;
+import com.stackunderflow.crudretrofitapp.fragments.DeleteFragment;
+import com.stackunderflow.crudretrofitapp.interfaces.CRUDInterface;
+import com.stackunderflow.crudretrofitapp.interfaces.DeleteInteface;
+import com.stackunderflow.crudretrofitapp.model.Product;
+import com.stackunderflow.crudretrofitapp.utils.Constants;
 
 import retrofit2.Call;
 import retrofit2.Callback;

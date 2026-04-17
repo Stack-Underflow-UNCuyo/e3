@@ -1,4 +1,4 @@
-package com.cavanosa.crudretrofitapp.interfaces;
+package com.stackunderflow.crudretrofitapp.interfaces;
 
 public interface DeleteInteface {
 
